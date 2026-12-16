@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.1"
+  version: "0.1.2"
 
 package:
   name: ctypes-dlpack
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/ctypes-dlpack/ctypes_dlpack-${{ version }}.tar.gz
-  sha256: 0fd91cf7eb69a40a4ebabfd2000cc8c100dbde574273f35a841c3446cd6dbe07
+  sha256: 8429610b7af2bad283a89c1c9074f30a8f591cc88da37444ce1e0a231cb08e2e
 
 build:
   number: 0
